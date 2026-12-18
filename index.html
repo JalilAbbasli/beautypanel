@@ -23,7 +23,8 @@
       --surface: #ffffff;
       --surface-2: #fbf9fd;
       --text: #1b1722;
-      --muted: #6c6578;
+      --muted: #5f5870;
+      --accent-text: #6d28d9;
       --border: #e6e0ee;
       --accent: #7c3aed;
       --accent-2: #6d28d9;
@@ -44,6 +45,7 @@
       --surface-2: #241f2e;
       --text: #f3effa;
       --muted: #a59db3;
+      --accent-text: #c4b5fd;
       --border: #332c40;
       --accent: #8b5cf6;
       --accent-2: #7c3aed;
@@ -68,7 +70,7 @@
       color: var(--text);
       min-height: 100vh;
       line-height: 1.5;
-      font-size: 13.5px;
+      font-size: 14px;
     }
 
     body.dark {
@@ -123,14 +125,14 @@
 
     .field { margin-bottom: 12px; }
     .field label {
-      display: block; font-size: 11.5px; font-weight: 600;
+      display: block; font-size: 12px; font-weight: 600;
       color: var(--muted); margin-bottom: 5px;
     }
 
     input, select, textarea {
       width: 100%;
       font-family: inherit;
-      font-size: 13px;
+      font-size: 14px;
       color: var(--text);
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -144,7 +146,7 @@
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      font-family: inherit; font-size: 14px; font-weight: 600;
       border-radius: 10px; padding: 9px 14px;
       border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
       white-space: nowrap;
@@ -154,7 +156,7 @@
     .btn-ghost { background: var(--surface-2); color: var(--text); border-color: var(--border); }
     .btn-ghost:hover { border-color: var(--accent); }
     .btn-danger { background: var(--err-bg); color: var(--err); border-color: transparent; }
-    .btn-sm { padding: 6px 10px; font-size: 11.5px; border-radius: 8px; }
+    .btn-sm { padding: 6px 10px; font-size: 13px; border-radius: 8px; }
     .w-full { width: 100%; }
 
     .msg { margin-top: 10px; font-size: 12px; padding: 8px 10px; border-radius: 8px; word-break: break-word; }
@@ -177,13 +179,13 @@
     }
     .nav-group { margin-bottom: 14px; }
     .nav-label {
-      font-size: 10px; font-weight: 700; letter-spacing: 0.06em;
-      color: var(--muted); padding: 4px 10px; text-transform: uppercase;
+      font-size: 12px; font-weight: 700;
+      color: var(--muted); padding: 4px 10px;
     }
     .nav-item {
       width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
       background: transparent; border: 0; color: var(--text);
-      font-family: inherit; font-size: 12.5px; font-weight: 500;
+      font-family: inherit; font-size: 14px; font-weight: 500;
       padding: 8px 10px; border-radius: 10px; cursor: pointer; text-align: left; margin-bottom: 2px;
     }
     .nav-left { display: inline-flex; align-items: center; gap: 9px; min-width: 0; }
@@ -191,11 +193,11 @@
     .nav-item:hover .nav-ico { color: var(--text); }
     .nav-item.active .nav-ico { color: var(--accent); }
     .nav-item:hover { background: var(--surface-2); }
-    .nav-item.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+    .nav-item.active { background: var(--accent-soft); color: var(--accent-text); font-weight: 600; }
 
     .badge {
-      background: var(--accent-soft); color: var(--accent);
-      font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent-text);
+      font-size: 12px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
       display: inline-flex; align-items: center; gap: 6px;
     }
     .badge button {
@@ -210,13 +212,13 @@
     }
     .theme-btn {
       border: 0; background: transparent; color: var(--muted);
-      font-family: inherit; font-size: 11px; font-weight: 600;
+      font-family: inherit; font-size: 12px; font-weight: 600;
       padding: 5px; border-radius: 7px; cursor: pointer;
     }
     .theme-btn.active { background: var(--accent); color: #fff; }
-    .user-box { font-size: 11.5px; color: var(--muted); word-break: break-all; }
+    .user-box { font-size: 12px; color: var(--muted); word-break: break-all; }
 
-    .cloud-status { font-size: 11px; font-weight: 600; padding: 6px 8px; border-radius: 8px; }
+    .cloud-status { font-size: 12px; font-weight: 600; padding: 6px 8px; border-radius: 8px; }
     .cloud-status.ok { background: var(--ok-bg); color: var(--ok); }
     .cloud-status.warn { background: var(--warn-bg); color: var(--warn); }
     .cloud-status.err { background: var(--err-bg); color: var(--err); }
@@ -266,44 +268,43 @@
     th, td {
       text-align: left; padding: 10px 8px;
       border-bottom: 1px solid var(--border);
-      font-size: 12.5px; vertical-align: middle;
+      font-size: 14px; vertical-align: middle;
     }
-    th { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    th { font-size: 12px; font-weight: 700; color: var(--muted); }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
     tfoot td { font-weight: 700; border-bottom: 0; }
 
-    .pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+    .pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
     .pill.ok { background: var(--ok-bg); color: var(--ok); }
     .pill.warn { background: var(--warn-bg); color: var(--warn); }
     .pill.err { background: var(--err-bg); color: var(--err); }
 
-    .pill.st-res { background: var(--accent-soft); color: var(--accent); }
+    .pill.st-res { background: var(--accent-soft); color: var(--accent-text); }
     .pill.st-ok { background: var(--ok-bg); color: var(--ok); }
     .pill.st-off { background: #e5e7eb; color: #4b5563; }
-    body.dark .pill.st-res { color: #c4b5fd; }
-    body.dark .pill.st-off { background: #2b2b33; color: #a1a1aa; }
+        body.dark .pill.st-off { background: #2b2b33; color: #a1a1aa; }
     .st-pick { position: relative; display: inline-block; cursor: pointer; }
-    .st-pick .pill::after { content: '▾'; margin-left: 5px; font-size: 10px; }
+    .st-pick .pill::after { content: '▾'; margin-left: 5px; font-size: 12px; }
     .st-pick select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
     .st-pick:focus-within .pill { outline: 2px solid var(--accent); outline-offset: 2px; }
     .srv-who { display: none; }
     .more-btn { background: transparent; border: 1px solid transparent; color: var(--muted); font-size: 18px; line-height: 1; padding: 2px 9px 6px; border-radius: 8px; cursor: pointer; }
     .more-btn:hover { background: var(--surface-2); color: var(--text); border-color: var(--border); }
     .row-menu { position: fixed; z-index: 1000; min-width: 120px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
-    .row-menu button { display: block; width: 100%; text-align: left; background: transparent; border: 0; padding: 9px 12px; font-size: 13px; font-weight: 600; color: var(--err); border-radius: 7px; cursor: pointer; }
+    .row-menu button { display: block; width: 100%; text-align: left; background: transparent; border: 0; padding: 9px 12px; font-size: 14px; font-weight: 600; color: var(--err); border-radius: 7px; cursor: pointer; }
     .row-menu button:hover { background: var(--err-bg); }
     .filter-toggle { display: none; }
     .chart-bars.empty { display: flex; height: auto; min-height: 70px; align-items: center; justify-content: center; }
-    .chart-empty { color: var(--muted); font-size: 13px; }
+    .chart-empty { color: var(--muted); font-size: 14px; }
     .bar-col.zero .bar-track { background: transparent; border-color: transparent; }
     .bar-col.zero .bar-fill { height: 2px !important; min-height: 2px; background: var(--border); }
-    .status-select { padding: 4px 8px; font-size: 11.5px; border-radius: 8px; width: auto; min-width: 118px; }
+    .status-select { padding: 4px 8px; font-size: 12px; border-radius: 8px; width: auto; min-width: 118px; }
     .mini-input { padding: 5px 8px; font-size: 12px; border-radius: 8px; width: 90px; }
     .mini-select { padding: 5px 8px; font-size: 12px; border-radius: 8px; width: auto; }
 
     .chart-bars {
       display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px;
-      align-items: end; height: 155px; padding-top: 14px;
+      align-items: end; height: 175px; padding-top: 14px;
     }
     .bar-col { display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end; }
     .bar-track {
@@ -315,8 +316,8 @@
       width: 100%; background: linear-gradient(180deg, var(--accent), var(--accent-2));
       border-radius: 7px; min-height: 4px; transition: height 0.25s ease;
     }
-    .bar-val { font-size: 10.5px; font-weight: 700; color: var(--text); }
-    .bar-lbl { font-size: 10.5px; color: var(--muted); font-weight: 600; }
+    .bar-val { font-size: 12px; font-weight: 700; color: var(--text); }
+    .bar-lbl { font-size: 12px; color: var(--muted); font-weight: 600; }
 
     .cat-progress-item { margin-bottom: 11px; }
     .cat-progress-head { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; font-weight: 600; margin-bottom: 5px; }
@@ -351,7 +352,7 @@
     }
     .detail-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
     .detail-sum { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
-    .detail-sec { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin: 14px 0 6px; }
+    .detail-sec { font-size: 12px; font-weight: 700; color: var(--muted); margin: 14px 0 6px; }
     .undo-bar {
       position: fixed; right: 20px; bottom: 20px;
       background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
@@ -365,10 +366,10 @@
       background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px;
     }
     .filter-bar .f { display: flex; flex-direction: column; gap: 4px; flex: 1 1 150px; min-width: 140px; max-width: 220px; }
-    .filter-bar .f label { font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-    .filter-bar input, .filter-bar select { padding: 7px 9px; font-size: 12.5px; border-radius: 8px; background: var(--surface); }
+    .filter-bar .f label { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .filter-bar input, .filter-bar select { padding: 7px 9px; font-size: 14px; border-radius: 8px; background: var(--surface); }
     .filter-bar .f-actions { display: flex; gap: 8px; align-items: center; margin-left: auto; }
-    .filter-count { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+    .filter-count { font-size: 12px; color: var(--muted); white-space: nowrap; }
     body.dark input[type="date"] { color-scheme: dark; }
 
     .notif-wrap { position: relative; }
@@ -376,7 +377,7 @@
     .bell-btn svg { width: 16px; height: 16px; }
     .bell-count {
       position: absolute; top: -7px; right: -7px;
-      background: var(--err); color: #fff; font-size: 10px; font-weight: 700;
+      background: var(--err); color: #fff; font-size: 12px; font-weight: 700;
       min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px;
       display: grid; place-items: center;
     }
@@ -392,13 +393,13 @@
     .notif-rez { flex-wrap: wrap; }
     .notif-rez .notif-main { flex: 1 1 200px; }
     .notif-rez .row-actions { margin-left: auto; }
-    .notif-item strong { font-size: 12.5px; display: block; }
+    .notif-item strong { font-size: 14px; display: block; }
     .notif-item span { font-size: 12px; color: var(--muted); }
     .notif-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
     .notif-dot.err { background: var(--err); }
     .notif-dot.warn { background: var(--warn); }
     .alert-card { border-color: var(--warn); }
-    .check-row { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 500; color: var(--text); cursor: pointer; }
+    .check-row { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text); cursor: pointer; }
     .check-row input { width: auto; }
     .cust-row { cursor: pointer; }
     .cust-row:hover td { background: var(--surface-2); }
@@ -406,6 +407,14 @@
     .cust-hist, .table-wrap td > .cust-hist, .table-wrap .cust-hist div { width: 100%; text-align: left; }
     .table-wrap .cust-hist .row-actions { justify-content: flex-start; }
     .cust-hist-item { padding: 8px 0; border-top: 1px dashed var(--border); display: flex; flex-direction: column; gap: 3px; }
+
+    .kpi-grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .kpi-grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .kpi-hero { grid-column: 1 / -1; order: -1; padding: 22px 24px; border-color: var(--accent); }
+    .kpi-hero .kpi-val { font-size: 40px; }
+    .kpi-quiet { box-shadow: none; backdrop-filter: none; background: transparent; padding: 14px 16px; }
+    .kpi-quiet .kpi-val { font-size: 20px; }
+    .bar-val { min-height: 30px; display: flex; align-items: flex-end; justify-content: center; text-align: center; line-height: 1.2; }
 
     @media (max-width: 1100px) {
       .grid-5 { grid-template-columns: repeat(3, 1fr); }
@@ -424,13 +433,13 @@
     .bn-item {
       display: flex; flex-direction: column; align-items: center; gap: 3px;
       background: transparent; border: 0; color: var(--muted); font-family: inherit;
-      font-size: 10.5px; font-weight: 600; padding: 6px 2px; border-radius: 10px; cursor: pointer;
+      font-size: 12px; font-weight: 600; padding: 6px 2px; border-radius: 10px; cursor: pointer;
     }
     .bn-item svg { width: 20px; height: 20px; }
-    .bn-item.active { color: var(--accent); background: var(--accent-soft); }
+    .bn-item.active { color: var(--accent-text); background: var(--accent-soft); }
     .bn-item.bn-add svg { background: var(--accent); color: #fff; border-radius: 10px; padding: 3px; width: 26px; height: 26px; }
     .pay-box { display: flex; flex-direction: column; gap: 6px; min-width: 230px; }
-    .pay-box .pay-meta { font-size: 11px; color: var(--muted); }
+    .pay-box .pay-meta { font-size: 12px; color: var(--muted); }
     .pay-box .row-actions { flex-wrap: nowrap; }
     .btn-ok { background: var(--ok); color: #fff; }
     .btn-wa { background: #25d366; color: #fff; }
@@ -465,11 +474,11 @@
     .dp-nav:hover { border-color: var(--accent); color: var(--accent); }
     .dp-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
     .dp-grid.months { grid-template-columns: repeat(3, 1fr); gap: 6px; }
-    .dp-wd { font-size: 10.5px; font-weight: 700; color: var(--muted); text-align: center; padding: 4px 0; }
+    .dp-wd { font-size: 12px; font-weight: 700; color: var(--muted); text-align: center; padding: 4px 0; }
     .dp-wd.we { color: var(--accent); }
     .dp-cell {
       height: 34px; border: 0; border-radius: 9px; background: transparent; color: var(--text);
-      font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer;
+      font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer;
     }
     .dp-grid.months .dp-cell { height: 44px; font-weight: 600; }
     .dp-cell:hover { background: var(--accent-soft); color: var(--accent); }
@@ -477,7 +486,7 @@
     .dp-cell.sel, .dp-cell.sel:hover { background: var(--accent); color: #fff; }
     .dp-foot { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
     .offline-bar {
-      background: var(--err-bg); color: var(--err); font-size: 12.5px; font-weight: 600;
+      background: var(--err-bg); color: var(--err); font-size: 14px; font-weight: 600;
       padding: 9px 12px; border-radius: 10px; margin-bottom: 14px;
     }
 
@@ -502,7 +511,9 @@
       .today-pill { display: none; }
       .bell-btn .bell-label { display: none; }
       .grid-3, .grid-2 { grid-template-columns: 1fr; }
-      .grid-4, .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-4, .grid-5, .kpi-grid-3, .kpi-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi-hero { padding: 18px; }
+      .kpi-hero .kpi-val { font-size: 32px; }
       .card { padding: 14px; }
       .kpi-val { font-size: 19px; }
       input, select, textarea { font-size: 16px; }
@@ -529,7 +540,7 @@
       .table-wrap tr { border: 1px solid var(--border); border-radius: 12px; padding: 6px 12px; margin-bottom: 10px; background: var(--surface); }
       .table-wrap td { border: 0; padding: 7px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: right; }
       .table-wrap td + td { border-top: 1px dashed var(--border); }
-      .table-wrap td::before { content: attr(data-label); font-size: 10.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; text-align: left; flex-shrink: 0; }
+      .table-wrap td::before { content: attr(data-label); font-size: 12px; font-weight: 700; color: var(--muted); text-align: left; flex-shrink: 0; }
       .table-wrap td:not([data-label])::before, .table-wrap td[data-label=""]::before { content: none; }
       .table-wrap td[colspan] { justify-content: center; text-align: center; }
       .table-wrap td[data-label=""] { justify-content: flex-end; }
@@ -546,12 +557,12 @@
       .table-wrap tr.rez-row td + td { border-top: 0; }
       .table-wrap tr.rez-row td::before { content: none; }
       .table-wrap tr.rez-row td > div { text-align: left; }
-      .table-wrap tr.rez-row .c-cust .muted { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .table-wrap tr.rez-row .c-cust .muted { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .table-wrap tr.rez-row .c-amt { text-align: right; padding-right: 34px; font-size: 14px; }
-      .table-wrap tr.rez-row .c-srv { font-size: 12.5px; }
+      .table-wrap tr.rez-row .c-srv { font-size: 14px; }
       .table-wrap tr.rez-row .srv-who { display: inline; }
       .table-wrap tr.rez-row .c-who { display: none; }
-      .table-wrap tr.rez-row .c-date { text-align: right; font-size: 12.5px; white-space: nowrap; align-self: center; }
+      .table-wrap tr.rez-row .c-date { text-align: right; font-size: 14px; white-space: nowrap; align-self: center; }
       .table-wrap tr.rez-row .c-pay { text-align: right; }
       .table-wrap tr.rez-row .c-pay .mini-select { padding: 3px 8px; }
       .table-wrap tr.rez-row .c-act { position: absolute; top: 6px; right: 6px; }
@@ -573,7 +584,7 @@
       .filter-bar:not(:has(.f-search)):not(.open) .f-actions:has(.filter-count:empty) { display: none; }
     }
     @media (max-width: 380px) {
-      .grid-4, .grid-5 { grid-template-columns: 1fr; }
+      .grid-4, .grid-5, .kpi-grid-3, .kpi-grid-4 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -852,23 +863,23 @@
             </div>
           </div>
         </div>
-        <div class="grid-4">
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('dashToday')" title="Ətraflı bax">
+        <div class="grid-4 kpi-grid-3">
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('dashToday')" title="Ətraflı bax">
             <div class="muted">Bugünkü rezervasiya</div>
             <div id="kpiToday" class="kpi-val">0</div>
             <div id="kpiTodaySub" class="muted" style="margin-top:4px;">Bu gün aktiv görüşlər</div>
           </div>
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('dashOpen')" title="Ətraflı bax">
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('dashOpen')" title="Ətraflı bax">
             <div class="muted">Rezerv edildi</div>
             <div id="kpiOpen" class="kpi-val">0</div>
             <div id="kpiOpenSub" class="muted" style="margin-top:4px;">İcra gözləyən işlər</div>
           </div>
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('dashRev')" title="Ətraflı bax">
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('dashRev')" title="Ətraflı bax">
             <div class="muted">Bu ay gəlir (tamamlanmış)</div>
             <div id="kpiRev" class="kpi-val">0.00</div>
             <div id="kpiAvgSub" class="muted" style="margin-top:4px;">Orta çek: 0.00</div>
           </div>
-          <div class="card card-click highlight" role="button" tabindex="0" onclick="openCardDetail('dashNet')" title="Ətraflı bax">
+          <div class="card card-click highlight kpi-hero" role="button" tabindex="0" onclick="openCardDetail('dashNet')" title="Ətraflı bax">
             <div class="muted">Bu ay xalis mənfəət</div>
             <div id="kpiNet" class="kpi-val">0.00</div>
             <div id="kpiNetSub" class="muted" style="margin-top:4px;">Xərclər və usta payı çıxılıb</div>
@@ -939,12 +950,12 @@
           </div>
         </div>
 
-        <div class="grid-5">
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('finSvc')" title="Ətraflı bax"><div class="muted">Xidmət gəliri</div><div id="finSvc" class="kpi-val">0.00</div><div id="finSvcSub" class="muted"></div></div>
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('finRent')" title="Ətraflı bax"><div class="muted">İcarə gəliri</div><div id="finRent" class="kpi-val">0.00</div><div id="finRentSub" class="muted"></div></div>
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('finExp')" title="Ətraflı bax"><div class="muted">Xərclər</div><div id="finExp" class="kpi-val">0.00</div><div id="finExpSub" class="muted"></div></div>
-          <div class="card card-click" role="button" tabindex="0" onclick="openCardDetail('finStaff')" title="Ətraflı bax"><div class="muted">Usta payı</div><div id="finStaff" class="kpi-val">0.00</div><div id="finStaffSub" class="muted"></div></div>
-          <div class="card card-click highlight" role="button" tabindex="0" onclick="openCardDetail('finNet')" title="Ətraflı bax"><div class="muted">Xalis mənfəət</div><div id="finNet" class="kpi-val">0.00</div><div class="muted">Gəlir − xərc − usta payı</div></div>
+        <div class="grid-5 kpi-grid-4">
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('finSvc')" title="Ətraflı bax"><div class="muted">Xidmət gəliri</div><div id="finSvc" class="kpi-val">0.00</div><div id="finSvcSub" class="muted"></div></div>
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('finRent')" title="Ətraflı bax"><div class="muted">İcarə gəliri</div><div id="finRent" class="kpi-val">0.00</div><div id="finRentSub" class="muted"></div></div>
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('finExp')" title="Ətraflı bax"><div class="muted">Xərclər</div><div id="finExp" class="kpi-val">0.00</div><div id="finExpSub" class="muted"></div></div>
+          <div class="card card-click kpi-quiet" role="button" tabindex="0" onclick="openCardDetail('finStaff')" title="Ətraflı bax"><div class="muted">Usta payı</div><div id="finStaff" class="kpi-val">0.00</div><div id="finStaffSub" class="muted"></div></div>
+          <div class="card card-click highlight kpi-hero" role="button" tabindex="0" onclick="openCardDetail('finNet')" title="Ətraflı bax"><div class="muted">Xalis mənfəət</div><div id="finNet" class="kpi-val">0.00</div><div class="muted">Gəlir − xərc − usta payı</div></div>
         </div>
 
         <div class="grid-2">
@@ -2422,7 +2433,7 @@
         method: $('#eMethod').value || 'Nağd'
       };
       state.expenses.unshift(item);
-      logAction(`Xərc əlavə edildi: ${item.cat} — ${n2(amount)}`);
+      logAction(`Xərc əlavə edildi: ${item.cat} — ${money(amount)}`);
       $('#eAmount').value = '';
       $('#eDesc').value = '';
       showMsg('#expMsg', 'Xərc yadda saxlanıldı.', 'ok');
@@ -2480,7 +2491,7 @@
       if (!s || amount <= 0) return;
       const m = periodRange('fin').m;
       state.staffPays.unshift({ id: uid(), name: s.name, month: m, amount, method: $(`#pm_${id}`).value, date: fmtDate() });
-      logAction(`Ustaya ödəniş: ${s.name} — ${n2(amount)} (${monthLabel(m)})`);
+      logAction(`Ustaya ödəniş: ${s.name} — ${money(amount)} (${monthLabel(m)})`);
       renderAll();
       await syncStateCloud();
     }
@@ -2491,7 +2502,7 @@
       if (!t || amount <= 0) return;
       const m = periodRange('fin').m;
       state.rentPays.unshift({ id: uid(), name: t.name, month: m, amount, method: $(`#pm_${id}`).value, date: fmtDate() });
-      logAction(`İcarə qəbul edildi: ${t.name} — ${n2(amount)} (${monthLabel(m)})`);
+      logAction(`İcarə qəbul edildi: ${t.name} — ${money(amount)} (${monthLabel(m)})`);
       renderAll();
       await syncStateCloud();
     }
@@ -2585,7 +2596,7 @@
 
     function setKpi(sel, val) {
       const el = $(sel);
-      el.textContent = n2(val);
+      el.textContent = money(val);
       el.classList.toggle('pos', val > 0);
       el.classList.toggle('neg', val < 0);
     }
@@ -2608,10 +2619,10 @@
       $('#kpiOpenSub').textContent = `Gözlənilən məbləğ: ${money(sum(open, (r) => r.price))}`;
 
       const f = calcFin(m);
-      $('#kpiRev').textContent = n2(f.svcRev);
+      $('#kpiRev').textContent = money(f.svcRev);
       $('#kpiAvgSub').textContent = `Orta çek: ${money(f.svc.length ? f.svcRev / f.svc.length : 0)}`;
       setKpi('#kpiNet', f.net);
-      $('#kpiNetSub').textContent = `Xərc: ${n2(f.expSum)} · Usta: ${n2(f.staffDue)} · İcarə: +${n2(f.rentIn)}`;
+      $('#kpiNetSub').textContent = `Xərc: ${money(f.expSum)} · Usta: ${money(f.staffDue)} · İcarə: +${money(f.rentIn)}`;
 
       // 7 gün
       const days = [];
@@ -2630,8 +2641,8 @@
       $('#weeklyChart').innerHTML = allZero ? '<div class="chart-empty">Son 7 gündə gəlir yoxdur</div>' : days.map((d) => {
         const pct = d.sum > 0 ? Math.max(8, Math.round((d.sum / maxVal) * 100)) : 2;
         return `
-          <div class="bar-col${d.sum > 0 ? '' : ' zero'}" title="${esc(d.label)}: ${n2(d.sum)} ${esc(cur)}">
-            <span class="bar-val">${d.sum > 0 ? d.sum.toFixed(0) : '0'}</span>
+          <div class="bar-col${d.sum > 0 ? '' : ' zero'}" title="${esc(d.label)}: ${esc(money(d.sum))}">
+            <span class="bar-val">${esc(money(d.sum))}</span>
             <div class="bar-track"><div class="bar-fill" style="height:${pct}%;"></div></div>
             <span class="bar-lbl">${esc(d.shortLbl)}</span>
           </div>`;
@@ -2669,7 +2680,7 @@
             <td>${esc(r.srv)}</td>
             <td><span class="muted">${esc(whoLabel(r.assignee, 'Təyin edilməyib'))}</span></td>
             <td>${esc(r.date)} ${esc(r.time || '')}</td>
-            <td class="num"><strong>${n2(r.price)}</strong> ${esc(cur)}</td>
+            <td class="num"><strong>${esc(money(r.price))}</strong></td>
             <td>${statusPill(r.status)}</td>
           </tr>`).join('')
         : '<tr><td colspan="6" class="muted">Yaxınlaşan rezervasiya yoxdur</td></tr>';
@@ -2686,14 +2697,14 @@
       $$('.finMonthTag').forEach((el) => { el.textContent = monthLabel(m); });
       $('#finPayTitle').textContent = `Ödəniş qeydləri — ${rg.label}`;
 
-      $('#finSvc').textContent = n2(f.svcRev);
+      $('#finSvc').textContent = money(f.svcRev);
       $('#finSvcSub').textContent = `${f.svc.length} tamamlanmış xidmət`;
-      $('#finRent').textContent = n2(f.rentIn);
+      $('#finRent').textContent = money(f.rentIn);
       const rentDue = sum(fm.tenantRows, (x) => x.left);
       $('#finRentSub').textContent = rentDue > 0 ? `Borc${mTag}: ${money(rentDue)}` : `Borc yoxdur${mTag}`;
-      $('#finExp').textContent = n2(f.expSum);
+      $('#finExp').textContent = money(f.expSum);
       $('#finExpSub').textContent = `${f.exps.length} qeyd`;
-      $('#finStaff').textContent = n2(f.staffDue);
+      $('#finStaff').textContent = money(f.staffDue);
       const staffLeft = sum(fm.staffRows, (x) => x.left);
       $('#finStaffSub').textContent = staffLeft > 0 ? `Ödənilməyib${mTag}: ${money(staffLeft)}` : `Hamısı ödənilib${mTag}`;
       setKpi('#finNet', f.net);
@@ -2701,9 +2712,9 @@
       $('#finMethodRows').innerHTML = f.methods.map((x) => `
         <tr>
           <td><strong>${x.pm}</strong></td>
-          <td class="num">${n2(x.inn)}</td>
-          <td class="num">${n2(x.out)}</td>
-          <td class="num"><strong>${n2(x.bal)}</strong> ${esc(cur)}</td>
+          <td class="num">${esc(money(x.inn))}</td>
+          <td class="num">${esc(money(x.out))}</td>
+          <td class="num"><strong>${esc(money(x.bal))}</strong></td>
         </tr>`).join('');
 
       const cats = Object.entries(f.expByCat).sort((a, b) => b[1] - a[1]);
@@ -2720,12 +2731,12 @@
         ? fm.staffRows.map((x) => `
           <tr>
             <td><strong>${esc(x.s.name)}</strong><div class="muted">${esc(x.s.role || '')}</div></td>
-            <td>${x.s.payType === 'salary' ? `Maaş ${n2(x.s.fee)}` : `${n2(x.s.fee)}%`}</td>
+            <td>${x.s.payType === 'salary' ? `Maaş ${esc(money(x.s.fee))}` : `${n2(x.s.fee)}%`}</td>
             <td class="num">${x.cnt}</td>
-            <td class="num">${n2(x.turnover)}</td>
-            <td class="num"><strong>${n2(x.due)}</strong></td>
-            <td class="num">${n2(x.paid)}</td>
-            <td class="num">${x.left > 0 ? `<span class="pill warn">${n2(x.left)}</span>` : '<span class="pill ok">0.00</span>'}</td>
+            <td class="num">${esc(money(x.turnover))}</td>
+            <td class="num"><strong>${esc(money(x.due))}</strong></td>
+            <td class="num">${esc(money(x.paid))}</td>
+            <td class="num">${x.left > 0 ? `<span class="pill warn">${esc(money(x.left))}</span>` : `<span class="pill ok">${esc(money(0))}</span>`}</td>
             <td>${payControls(x.s.id, x.left, 'payStaff', 'Ödə')}</td>
           </tr>`).join('')
         : '<tr><td colspan="8" class="muted">Əməkdaş əlavə edilməyib</td></tr>';
@@ -2734,9 +2745,9 @@
         ? fm.tenantRows.map((x) => `
           <tr>
             <td><strong>${esc(x.t.name)}</strong><div class="muted">${esc(x.t.role || '')}</div></td>
-            <td class="num">${n2(x.t.fee)}</td>
-            <td class="num">${n2(x.paid)}</td>
-            <td class="num">${n2(x.left)}</td>
+            <td class="num">${esc(money(x.t.fee))}</td>
+            <td class="num">${esc(money(x.paid))}</td>
+            <td class="num">${esc(money(x.left))}</td>
             <td>${x.left <= 0 ? '<span class="pill ok">Ödənilib</span>' : x.paid > 0 ? '<span class="pill warn">Qismən</span>' : '<span class="pill err">Ödənilməyib</span>'}</td>
             <td>${payControls(x.t.id, x.left, 'receiveRent', 'Qəbul et')}</td>
           </tr>`).join('')
@@ -2753,7 +2764,7 @@
             <td>${p.kind}</td>
             <td>${esc(payNameLabel(p.key, p.name))}</td>
             <td>${esc(p.method)}</td>
-            <td class="num">${p.sign}${n2(p.amount)}</td>
+            <td class="num">${p.sign}${esc(money(p.amount))}</td>
             <td><button type="button" class="btn btn-danger btn-sm" onclick="delItem('${p.key}', '${esc(p.id)}')">Sil</button></td>
           </tr>`).join('')
         : '<tr><td colspan="6" class="muted">Bu dövrdə ödəniş qeydi yoxdur</td></tr>';
@@ -2775,7 +2786,7 @@
             <td>${esc(x.cat)}</td>
             <td>${esc(x.desc || '-')}</td>
             <td>${esc(x.method)}</td>
-            <td class="num"><strong>${n2(x.amount)}</strong></td>
+            <td class="num"><strong>${esc(money(x.amount))}</strong></td>
             <td><button type="button" class="btn btn-danger btn-sm" onclick="delItem('expenses', '${esc(x.id)}')">Sil</button></td>
           </tr>`).join('')
         : '<tr><td colspan="6" class="muted">Bu dövrdə xərc yoxdur</td></tr>';
@@ -2806,7 +2817,7 @@
             <td class="c-srv">${esc(r.srv)}${r.assignee ? `<span class="srv-who muted"> · ${esc(whoLabel(r.assignee))}</span>` : ''}</td>
             <td class="c-who"><span class="muted">${esc(whoLabel(r.assignee))}</span></td>
             <td class="c-date">${esc(r.date)} ${esc(r.time || '')}</td>
-            <td class="num c-amt">${n2(r.price)} ${esc(cur)}</td>
+            <td class="num c-amt">${esc(money(r.price))}</td>
             <td class="c-pay"><select class="mini-select" onchange="setRezField('${esc(r.id)}', 'payMethod', this.value)">${methodOptions(r.payMethod)}</select></td>
             <td class="c-st">
               <label class="st-pick">${statusPill(r.status)}<select aria-label="Status" onchange="setRezField('${esc(r.id)}', 'status', this.value)">
@@ -2829,7 +2840,7 @@
       lastRepList = list;
       $('#fRepCount').textContent = `${list.length} qeyd`;
       $('#repCnt').textContent = list.filter((r) => r.status !== 'Ləğv edildi').length;
-      $('#repDone').textContent = n2(sum(list.filter((r) => r.status === 'Tamamlandı'), (r) => r.price));
+      $('#repDone').textContent = money(sum(list.filter((r) => r.status === 'Tamamlandı'), (r) => r.price));
       $('#repCancel').textContent = list.filter((r) => r.status === 'Ləğv edildi').length;
       $('#repRows').innerHTML = list.length
         ? list.map((r) => `
@@ -2839,7 +2850,7 @@
             <td>${esc(r.srv)}</td>
             <td><span class="muted">${esc(whoLabel(r.assignee))}</span></td>
             <td>${esc(r.payMethod)}</td>
-            <td class="num">${n2(r.price)} ${esc(cur)}</td>
+            <td class="num">${esc(money(r.price))}</td>
             <td>${statusPill(r.status)}</td>
           </tr>`).join('')
         : '<tr><td colspan="7" class="muted">Bu dövr üçün qeyd yoxdur</td></tr>';
@@ -2855,7 +2866,7 @@
           <tr>
             <td><strong>${esc(s.name)}</strong></td>
             <td>${esc(s.cat)}</td>
-            <td class="num">${n2(s.price)} ${esc(cur)}</td>
+            <td class="num">${esc(money(s.price))}</td>
             <td><button type="button" class="btn btn-danger btn-sm" onclick="delItem('services', '${esc(s.id)}')">Sil</button></td>
           </tr>`).join('')
         : `<tr><td colspan="4" class="muted">${state.services.length ? 'Filtrə uyğun xidmət yoxdur' : 'Xidmət əlavə edilməyib'}</td></tr>`;
@@ -2905,7 +2916,7 @@
             <td>${esc(c.phone)}</td>
             <td class="num">${c.cnt}</td>
             <td>${esc(c.lastLbl)}</td>
-            <td class="num">${n2(c.sum)} ${esc(cur)}</td>
+            <td class="num">${esc(money(c.sum))}</td>
           </tr>${openCust === c.key ? `<tr class="cust-hist-row"><td colspan="5">${custHistoryHtml(c.key)}</td></tr>` : ''}`).join('')
         : '<tr><td colspan="5" class="muted">Müştəri yoxdur</td></tr>';
     }
@@ -2946,7 +2957,7 @@
         ${list.map((r) => `
           <div class="cust-hist-item">
             <div><strong>${esc(r.date)} ${esc(r.time || '')}</strong> · ${esc(r.srv)}${r.assignee ? ` · <span class="muted">${esc(whoLabel(r.assignee))}</span>` : ''}</div>
-            <div class="row-actions">${n2(r.price)} ${esc(cur)} · ${esc(r.payMethod)} ${statusPill(r.status)}</div>
+            <div class="row-actions">${esc(money(r.price))} · ${esc(r.payMethod)} ${statusPill(r.status)}</div>
             ${r.note ? `<div class="muted">Qeyd: ${esc(r.note)}</div>` : ''}
           </div>`).join('')}
       </div>`;
@@ -2990,8 +3001,8 @@
             <td><strong>${esc(x.s.name)}</strong></td>
             <td>${esc(x.s.role || '-')}</td>
             <td>${x.s.payType === 'salary' ? `Aylıq maaş: ${esc(money(x.s.fee))}` : `Xidmətdən ${n2(x.s.fee)}%`}</td>
-            <td class="num">${n2(x.turnover)}</td>
-            <td class="num"><strong>${n2(x.due)}</strong></td>
+            <td class="num">${esc(money(x.turnover))}</td>
+            <td class="num"><strong>${esc(money(x.due))}</strong></td>
             <td><button type="button" class="btn btn-danger btn-sm" onclick="delItem('staff', '${esc(x.s.id)}')">Sil</button></td>
           </tr>`).join('')
         : '<tr><td colspan="6" class="muted">Əməkdaş yoxdur</td></tr>';
@@ -3025,7 +3036,7 @@
       const method = $(`#tp_m_${id}`)?.value || 'Nağd';
       state.rentPays.unshift({ id: uid(), name: t.name, month: tg.m, amount, method, date: fmtDate() });
       const leftAfter = Math.max(0, +(tg.left - amount).toFixed(2));
-      logAction(`İcarə ${mode === 'full' || leftAfter === 0 ? 'tam' : 'qismən'} ödənişi: ${t.name} — ${n2(amount)} (${monthLabel(tg.m)})`);
+      logAction(`İcarə ${mode === 'full' || leftAfter === 0 ? 'tam' : 'qismən'} ödənişi: ${t.name} — ${money(amount)} (${monthLabel(tg.m)})`);
       showMsg('#tenMsg', leftAfter === 0
         ? `${t.name}: ${monthLabel(tg.m)} icarəsi tam ödənildi (${money(amount)}, ${method}).`
         : `${t.name}: ${money(amount)} qismən ödəniş qəbul edildi. Qalıq: ${money(leftAfter)}.`, 'ok');
@@ -3038,7 +3049,7 @@
       const map = {
         '{ad}': t.name,
         '{salon}': state.settings.salonName || 'Salon',
-        '{məbləğ}': `${n2(i.left)} ${getCurrency()}`,
+        '{məbləğ}': `${money(i.left)}`,
         '{ay}': monthLabel(i.m),
         '{tarix}': i.dueLbl,
         '{qalıb}': when
@@ -3106,7 +3117,7 @@
           return `
           <tr>
             <td><strong>${esc(t.name)}</strong><div class="muted">${t.phone ? esc(fmtPhone(t.phone)) : 'WhatsApp nömrəsi yoxdur'}</div></td>
-            <td class="num"><strong>${n2(i.left)}</strong> ${esc(getCurrency())}</td>
+            <td class="num"><strong>${esc(money(i.left))}</strong></td>
             <td>${esc(i.dueLbl)}</td>
             <td>${st}</td>
             <td>${last}</td>
@@ -3250,8 +3261,8 @@
           if (t.fee > 0) {
             const leftThis = Math.max(0, +(t.fee - paidThis).toFixed(2));
             if (leftThis <= 0) month = '<span class="pill ok">Ödənilib</span>';
-            else if (paidThis > 0) month = `<span class="pill warn">Qismən: ${n2(paidThis)} / ${n2(t.fee)}</span><div class="muted">Qalıq: ${n2(leftThis)}</div>`;
-            else if (info?.status === 'overdue' && info.m === m) month = `<span class="pill err">Gecikir: ${n2(leftThis)}</span>`;
+            else if (paidThis > 0) month = `<span class="pill warn">Qismən: ${esc(money(paidThis))} / ${esc(money(t.fee))}</span><div class="muted">Qalıq: ${esc(money(leftThis))}</div>`;
+            else if (info?.status === 'overdue' && info.m === m) month = `<span class="pill err">Gecikir: ${esc(money(leftThis))}</span>`;
             else month = '<span class="pill err">Ödənilməyib</span>';
           }
           let payCell = '<span class="muted">İcarə məbləği yoxdur</span>';
@@ -3259,9 +3270,9 @@
             const tg = tenantPayTarget(t);
             payCell = `
               <div class="pay-box">
-                <div class="pay-meta">${monthLabel(tg.m)}${tg.ahead ? ' (əvvəlcədən)' : ''} · qalıq <strong>${n2(tg.left)}</strong></div>
+                <div class="pay-meta">${monthLabel(tg.m)}${tg.ahead ? ' (əvvəlcədən)' : ''} · qalıq <strong>${esc(money(tg.left))}</strong></div>
                 <div class="row-actions">
-                  <button type="button" class="btn btn-ok btn-sm" onclick="payTenant('${id}', 'full')" ${tg.left > 0 ? '' : 'disabled'}>Tam ödə ${n2(tg.left)}</button>
+                  <button type="button" class="btn btn-ok btn-sm" onclick="payTenant('${id}', 'full')" ${tg.left > 0 ? '' : 'disabled'}>Tam ödə ${esc(money(tg.left))}</button>
                   <select class="mini-select" id="tp_m_${id}" aria-label="Ödəniş üsulu">${methodOptions('Nağd')}</select>
                 </div>
                 <div class="row-actions">
@@ -3306,8 +3317,8 @@
 
     const recRowsTable = (list, withStatus = true) => detailTable(
       [{ t: 'Tarix' }, { t: 'Müştəri' }, { t: 'Xidmət' }, { t: 'Əməkdaş / İcarədar' }, { t: 'Üsul' }, { t: 'Məbləğ', num: true }, ...(withStatus ? [{ t: 'Status' }] : [])],
-      list.map((r) => [esc(`${r.date} ${r.time || ''}`), `<strong>${esc(r.cust)}</strong>`, esc(r.srv), `<span class="muted">${esc(whoLabel(r.assignee))}</span>`, esc(r.payMethod), n2(r.price), ...(withStatus ? [statusPill(r.status)] : [])]),
-      list.length > 1 ? ['Cəmi', '', '', '', '', `<strong>${n2(sum(list, (r) => r.price))}</strong>`, ...(withStatus ? [''] : [])] : null
+      list.map((r) => [esc(`${r.date} ${r.time || ''}`), `<strong>${esc(r.cust)}</strong>`, esc(r.srv), `<span class="muted">${esc(whoLabel(r.assignee))}</span>`, esc(r.payMethod), esc(money(r.price)), ...(withStatus ? [statusPill(r.status)] : [])]),
+      list.length > 1 ? ['Cəmi', '', '', '', '', `<strong>${esc(money(sum(list, (r) => r.price)))}</strong>`, ...(withStatus ? [''] : [])] : null
     );
 
     const pills = (arr) => `<div class="detail-sum">${arr.map(([k, v]) => `<span class="badge">${esc(k)}: ${esc(v)}</span>`).join('')}</div>`;
@@ -3323,17 +3334,17 @@
       const list = [...f.svc].sort((a, b) => recSortKey(b) - recSortKey(a));
       return pills(byKey(list, (r) => r.payMethod, (r) => r.price).map(([k, v]) => [k, money(v)]))
         + sec('Əməkdaş / icarədar üzrə')
-        + detailTable([{ t: 'Kim' }, { t: 'Məbləğ', num: true }], byKey(list, (r) => whoLabel(r.assignee, 'Təyin edilməyib'), (r) => r.price).map(([k, v]) => [esc(k), n2(v)]))
+        + detailTable([{ t: 'Kim' }, { t: 'Məbləğ', num: true }], byKey(list, (r) => whoLabel(r.assignee, 'Təyin edilməyib'), (r) => r.price).map(([k, v]) => [esc(k), esc(money(v))]))
         + sec('Tamamlanmış xidmətlər') + recRowsTable(list, false);
     }
 
     function netDetail(f) {
       return detailTable([{ t: 'Maddə' }, { t: 'Məbləğ', num: true }], [
-        ['Xidmət gəliri (tamamlanmış)', `+${n2(f.svcRev)}`],
-        ['İcarə gəliri (alınan)', `+${n2(f.rentIn)}`],
-        ['Xərclər', `−${n2(f.expSum)}`],
-        ['Usta payı (hesablanan)', `−${n2(f.staffDue)}`]
-      ], ['<strong>Xalis mənfəət</strong>', `<strong>${n2(f.net)}</strong>`]);
+        ['Xidmət gəliri (tamamlanmış)', `+${esc(money(f.svcRev))}`],
+        ['İcarə gəliri (alınan)', `+${esc(money(f.rentIn))}`],
+        ['Xərclər', `−${esc(money(f.expSum))}`],
+        ['Usta payı (hesablanan)', `−${esc(money(f.staffDue))}`]
+      ], ['<strong>Xalis mənfəət</strong>', `<strong>${esc(money(f.net))}</strong>`]);
     }
 
     function openCardDetail(kind) {
@@ -3359,28 +3370,28 @@
         title = `İcarə gəliri — ${mLbl}`;
         body = sec(`İcarədarlar üzrə — ${monthLabel(m)}`) + detailTable(
           [{ t: 'İcarədar' }, { t: 'Aylıq', num: true }, { t: 'Ödənilib', num: true }, { t: 'Borc', num: true }],
-          fm.tenantRows.map((x) => [`<strong>${esc(x.t.name)}</strong>`, n2(x.t.fee), n2(x.paid), x.left > 0 ? `<span class="pill warn">${n2(x.left)}</span>` : '0.00']),
-          ['Cəmi', n2(sum(fm.tenantRows, (x) => x.t.fee)), n2(sum(fm.tenantRows, (x) => x.paid)), n2(sum(fm.tenantRows, (x) => x.left))]
+          fm.tenantRows.map((x) => [`<strong>${esc(x.t.name)}</strong>`, esc(money(x.t.fee)), esc(money(x.paid)), x.left > 0 ? `<span class="pill warn">${esc(money(x.left))}</span>` : esc(money(0))]),
+          ['Cəmi', esc(money(sum(fm.tenantRows, (x) => x.t.fee))), esc(money(sum(fm.tenantRows, (x) => x.paid))), esc(money(sum(fm.tenantRows, (x) => x.left)))]
         ) + sec('Ödəniş qeydləri') + detailTable(
           [{ t: 'Tarix' }, { t: 'İcarədar' }, { t: 'Üsul' }, { t: 'Məbləğ', num: true }],
-          [...f.rentPays].sort((a, b) => (parseD(b.date)?.getTime() || 0) - (parseD(a.date)?.getTime() || 0)).map((p) => [esc(p.date), esc(payNameLabel('rentPays', p.name)), esc(p.method), n2(p.amount)])
+          [...f.rentPays].sort((a, b) => (parseD(b.date)?.getTime() || 0) - (parseD(a.date)?.getTime() || 0)).map((p) => [esc(p.date), esc(payNameLabel('rentPays', p.name)), esc(p.method), esc(money(p.amount))])
         );
       } else if (kind === 'finExp') {
         title = `Xərclər — ${mLbl}`;
-        body = sec('Kateqoriya üzrə') + detailTable([{ t: 'Kateqoriya' }, { t: 'Məbləğ', num: true }], byKey(f.exps, (x) => x.cat, (x) => x.amount).map(([k, v]) => [esc(k), n2(v)]), ['Cəmi', `<strong>${n2(f.expSum)}</strong>`])
+        body = sec('Kateqoriya üzrə') + detailTable([{ t: 'Kateqoriya' }, { t: 'Məbləğ', num: true }], byKey(f.exps, (x) => x.cat, (x) => x.amount).map(([k, v]) => [esc(k), esc(money(v))]), ['Cəmi', `<strong>${esc(money(f.expSum))}</strong>`])
           + sec('Bütün xərclər') + detailTable(
             [{ t: 'Tarix' }, { t: 'Kateqoriya' }, { t: 'Təsvir' }, { t: 'Üsul' }, { t: 'Məbləğ', num: true }],
-            [...f.exps].sort((a, b) => (parseD(b.date)?.getTime() || 0) - (parseD(a.date)?.getTime() || 0)).map((x) => [esc(x.date), esc(x.cat), esc(x.desc || '-'), esc(x.method), n2(x.amount)])
+            [...f.exps].sort((a, b) => (parseD(b.date)?.getTime() || 0) - (parseD(a.date)?.getTime() || 0)).map((x) => [esc(x.date), esc(x.cat), esc(x.desc || '-'), esc(x.method), esc(money(x.amount))])
           );
       } else if (kind === 'finStaff') {
         title = `Usta payı — ${mLbl}`;
         body = detailTable(
           [{ t: 'Usta' }, { t: 'Şərt' }, { t: 'Dövriyyə', num: true }, { t: 'Hesablanan', num: true }, { t: 'Ödənilib', num: true }, { t: 'Qalıq', num: true }],
-          f.staffRows.map((x) => [`<strong>${esc(x.s.name)}</strong>`, x.s.payType === 'salary' ? `Maaş ${n2(x.s.fee)}` : `${n2(x.s.fee)}%`, n2(x.turnover), n2(x.due), n2(x.paid), n2(x.left)]),
-          ['Cəmi', '', n2(sum(f.staffRows, (x) => x.turnover)), n2(f.staffDue), n2(sum(f.staffRows, (x) => x.paid)), n2(sum(f.staffRows, (x) => x.left))]
+          f.staffRows.map((x) => [`<strong>${esc(x.s.name)}</strong>`, x.s.payType === 'salary' ? `Maaş ${esc(money(x.s.fee))}` : `${n2(x.s.fee)}%`, esc(money(x.turnover)), esc(money(x.due)), esc(money(x.paid)), esc(money(x.left))]),
+          ['Cəmi', '', esc(money(sum(f.staffRows, (x) => x.turnover))), esc(money(f.staffDue)), esc(money(sum(f.staffRows, (x) => x.paid))), esc(money(sum(f.staffRows, (x) => x.left)))]
         ) + sec('Ödəniş qeydləri') + detailTable(
           [{ t: 'Tarix' }, { t: 'Usta' }, { t: 'Üsul' }, { t: 'Məbləğ', num: true }],
-          f.staffPays.map((p) => [esc(p.date), esc(payNameLabel('staffPays', p.name)), esc(p.method), n2(p.amount)])
+          f.staffPays.map((p) => [esc(p.date), esc(payNameLabel('staffPays', p.name)), esc(p.method), esc(money(p.amount))])
         );
       } else if (kind === 'repCnt') {
         title = `Rezervasiyalar (ləğvsiz) — ${mLbl}`;
@@ -3464,7 +3475,7 @@
           key: `rent_${t.id}_${i.m}`,
           level: i.status === 'overdue' ? 'err' : 'warn',
           title: `İcarə ödənişi: ${t.name}`,
-          text: `${n2(i.left)} ${cur} — ödəniş tarixi ${i.dueLbl} (${when})${t.reminded && t.reminded.m === i.m ? ` · WhatsApp xatırlatması: ${t.reminded.date}` : ''}`,
+          text: `${money(i.left)} — ödəniş tarixi ${i.dueLbl} (${when})${t.reminded && t.reminded.m === i.m ? ` · WhatsApp xatırlatması: ${t.reminded.date}` : ''}`,
           page: 'wa', month: i.m, sort: i.days, tenantId: t.id, hasPhone: !!t.phone
         });
       });
